@@ -1,0 +1,35 @@
+-----------------------------------------------------------
+JEFF'S CURRICULUM VITAE
+-----------------------------------------------------------
+
+Name: Jeff
+Profession: Creative Developer & Designer
+Email: hello@jeff.com
+Website: (Current Portfolio)
+
+-----------------------------------------------------------
+ABOUT ME
+-----------------------------------------------------------
+I am a passionate software engineer with a deep interest in crafting 
+pixel-perfect, interactive, and functional web applications. 
+My focus is on delivering exceptional user experiences backed by 
+robust, scalable code.
+
+-----------------------------------------------------------
+EXPERIENCE
+-----------------------------------------------------------
+* Senior Frontend Developer
+  Built large-scale single page applications focusing on performance and UX.
+
+* UI/UX Designer
+  Crafted digital experiences prioritizing aesthetic and function.
+
+-----------------------------------------------------------
+SKILLS
+-----------------------------------------------------------
+HTML5, CSS3, JavaScript (ES6+), React, Vue, Next.js, Node.js, Next.js, UI/UX Design
+
+-----------------------------------------------------------
+*Note: This is a placeholder text file generated for your portfolio. 
+Please replace this file (assets/Jeff_CV.txt) with your actual PDF CV 
+and update the link in index.html to .pdf when ready.*
